@@ -1,0 +1,79 @@
+================================================================================
+ERROR and UNEXPECTED
+================================================================================
+
+(module
+  (ERROR
+    (UNEXPECTED 'x')
+    (UNEXPECTED ''')
+    (UNEXPECTED '\')
+    (UNEXPECTED '\n')
+    (UNEXPECTED '\t')
+    (UNEXPECTED 233)
+    (UNEXPECTED INVALID)
+    (identifier)))
+
+--------------------------------------------------------------------------------
+
+(document
+  (node
+    (kind)
+    (error
+      (unexpected
+        (character))
+      (unexpected
+        (character))
+      (unexpected
+        (character))
+      (unexpected
+        (character))
+      (unexpected
+        (character))
+      (unexpected
+        (integer))
+      (unexpected)
+      (node
+        (kind)))))
+
+================================================================================
+MISSING nodes
+================================================================================
+
+(source_file
+  (parameters (MISSING ")"))
+  (string (MISSING """))
+  (MISSING identifier)
+  (block (MISSING "end")))
+
+--------------------------------------------------------------------------------
+
+(document
+  (node
+    (kind)
+    (node
+      (kind)
+      (missing
+        (string)))
+    (node
+      (kind)
+      (missing
+        (string)))
+    (missing
+      (kind))
+    (node
+      (kind)
+      (missing
+        (string)))))
+
+================================================================================
+NULL
+================================================================================
+
+(a (NULL))
+
+--------------------------------------------------------------------------------
+
+(document
+  (node
+    (kind)
+    (null)))

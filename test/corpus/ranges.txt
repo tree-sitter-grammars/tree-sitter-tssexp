@@ -1,0 +1,93 @@
+================================================================================
+tree-sitter parse output
+================================================================================
+
+(module [0, 0] - [2, 0]
+  (function_definition [0, 0] - [1, 6]
+    name: (identifier [0, 4] - [0, 5])
+    parameters: (parameters [0, 5] - [0, 6])
+    body: (block [1, 2] - [1, 6]
+      (pass_statement [1, 2] - [1, 6]))))
+
+--------------------------------------------------------------------------------
+
+(document
+  (node
+    (kind)
+    (range
+      (point
+        (integer)
+        (integer))
+      (point
+        (integer)
+        (integer)))
+    (node
+      (kind)
+      (range
+        (point
+          (integer)
+          (integer))
+        (point
+          (integer)
+          (integer)))
+      (field
+        (field_name)
+        (node
+          (kind)
+          (range
+            (point
+              (integer)
+              (integer))
+            (point
+              (integer)
+              (integer)))))
+      (field
+        (field_name)
+        (node
+          (kind)
+          (range
+            (point
+              (integer)
+              (integer))
+            (point
+              (integer)
+              (integer)))))
+      (field
+        (field_name)
+        (node
+          (kind)
+          (range
+            (point
+              (integer)
+              (integer))
+            (point
+              (integer)
+              (integer)))
+          (node
+            (kind)
+            (range
+              (point
+                (integer)
+                (integer))
+              (point
+                (integer)
+                (integer)))))))))
+
+================================================================================
+MISSING with a range
+================================================================================
+
+(MISSING ")" [0, 6] - [0, 6])
+
+--------------------------------------------------------------------------------
+
+(document
+  (missing
+    (string)
+    (range
+      (point
+        (integer)
+        (integer))
+      (point
+        (integer)
+        (integer)))))

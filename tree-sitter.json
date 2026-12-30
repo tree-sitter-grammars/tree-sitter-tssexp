@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "tssexp",
+      "camelcase": "Tssexp",
+      "title": "tree-sitter S-expression",
+      "scope": "source.tssexp",
+      "path": ".",
+      "file-types": [
+        "tssexp"
+      ],
+      "highlights": "queries/highlights.scm",
+      "injection-regex": "^tssexp$",
+      "class-name": "TreeSitterTssexp"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "TS S-expression grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Will Lillis"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-tssexp"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": false,
+    "node": false,
+    "python": false,
+    "rust": true,
+    "swift": false,
+    "zig": false
+  }
+}
