@@ -387,11 +387,13 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 1:
       if (lookahead == '"') ADVANCE(20);
-      if ((!eof && lookahead != '\n')) ADVANCE(2);
+      if (lookahead != 0 &&
+          lookahead != '\n') ADVANCE(2);
       END_STATE();
     case 2:
       if (lookahead == '"') ADVANCE(19);
-      if ((!eof && lookahead != '\n')) ADVANCE(2);
+      if (lookahead != 0 &&
+          lookahead != '\n') ADVANCE(2);
       END_STATE();
     case 3:
       if (lookahead == '\'') ADVANCE(17);
@@ -405,7 +407,8 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 5:
       if (lookahead == '\\') ADVANCE(4);
-      if ((!eof && lookahead != '\n')) ADVANCE(3);
+      if (lookahead != 0 &&
+          lookahead != '\n') ADVANCE(3);
       END_STATE();
     case 6:
       if (eof) ADVANCE(7);
@@ -475,7 +478,8 @@ static bool ts_lex(TSLexer *lexer, TSStateId state) {
       END_STATE();
     case 21:
       ACCEPT_TOKEN(sym_comment);
-      if ((!eof && lookahead != '\n')) ADVANCE(21);
+      if (lookahead != 0 &&
+          lookahead != '\n') ADVANCE(21);
       END_STATE();
     default:
       return false;
